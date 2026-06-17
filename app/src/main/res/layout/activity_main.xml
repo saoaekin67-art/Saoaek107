@@ -8,13 +8,10 @@
     tools:context=".MainActivity">
 
     <TextView
-        android:layout_width="199dp"
-        android:layout_height="140dp"
-        android:layout_marginTop="352dp"
-        android:text="Classroon"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.825"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="bugmig"
+        tools:layout_editor_absoluteX="152dp"
+        tools:layout_editor_absoluteY="336dp" />
 </androidx.constraintlayout.widget.ConstraintLayout>
